@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMBerry</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMBerry</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryBerryM</module>
+        <module>../TempBaseJavaLibraryBerryM</module>
+        
+        <module>../../allbinary_src/LogBerryM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcBerryM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryBerryM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryBerryM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryBerryM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryBerryM</module>
+
+        <module>../ExceptionHTMLJavaLibraryBerryM</module>
+        <module>../J2MEExceptionLibraryBerryM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryBerryM</module>
+        <module>../J2MEUtilJavaLibraryBerryM</module>
+        <module>../J2MEColorJavaLibraryBerryM</module>
+        <module>../EventJ2MELibraryBerryM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryBerryM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryBerryM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryBerryM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryBerryM</module>-->
+        <module>../logging/LoggingNoneBerryM</module>
+        <module>../logging/LoggingJ2MEAllBerryM</module>
+        <module>../logging/LoggingJ2MEExceptionBerryM</module>
+        <!--<module>../logging/LoggingAndroidAllBerryM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionBerryM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryBerryM</module>
+        
+        <module>../lib/BaseMathLibraryBerryM</module>
+        <module>../lib/BasicMathLibraryBerryM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryBerryM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryBerryM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryBerryM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryBerryM</module>
+        <module>../time/TimeJavaLibraryBerryM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryBerryM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryBerryM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryBerryM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryBerryM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryBerryM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOBerryM</module>
+
+        <module>../lib/TrigBaseLibraryBerryM</module>
+
+    </modules>
+
+</project>
+

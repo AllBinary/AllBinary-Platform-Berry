@@ -1,0 +1,61 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.resources
+# jclass OnDemandResourcesFactory extends Object
+var OnDemandResourcesFactory__sinit = 0
+def OnDemandResourcesFactory__clinit()
+    if (OnDemandResourcesFactory__sinit != 0)
+        return 0
+    end
+    OnDemandResourcesFactory__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+end
+def OnDemandResourcesFactory__initFields(this)
+    return 0
+    return 0
+end
+def OnDemandResourcesFactory__init_0(this)
+    Object__init_0(this)
+    if (jexc != 0)
+        return 0
+    end
+    return OnDemandResourcesFactory__initFields(this)
+    return 0
+end
+def OnDemandResourcesFactory__new_0()
+    OnDemandResourcesFactory__clinit()
+    var this = jnew(jcid_OnDemandResourcesFactory, jsize_OnDemandResourcesFactory)
+    OnDemandResourcesFactory__init_0(this)
+    if (jexc != 0)
+        return 0
+    end
+    return this
+    return 0
+end
+def OnDemandResourcesFactory__m_size_0(this)
+    return 0
+    return 0
+    return 0
+end
+def OnDemandResourcesFactory__m_remove_1__pI(this, p_layerId)
+    var l_layerId = p_layerId
+    return OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()
+    return 0
+    return 0
+end
+

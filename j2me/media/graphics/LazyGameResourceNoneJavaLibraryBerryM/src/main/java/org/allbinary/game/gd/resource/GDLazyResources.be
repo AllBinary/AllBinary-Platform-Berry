@@ -1,0 +1,82 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.gd.resource
+# jclass GDLazyResources extends Object
+# jfield GDLazyResources imageResourceWidthArray imageResourceHeightArray requiredResourcesBeforeLoadingArray
+var GDLazyResources__sinit = 0
+var GDLazyResources__sv_instance = 0
+def GDLazyResources__sget_instance()
+    GDLazyResources__clinit()
+    return GDLazyResources__sv_instance
+    return 0
+end
+def GDLazyResources__sset_instance(v)
+    GDLazyResources__clinit()
+    GDLazyResources__sv_instance = v
+    return v
+    return 0
+end
+def GDLazyResources__clinit()
+    if (GDLazyResources__sinit != 0)
+        return 0
+    end
+    GDLazyResources__sinit = 1
+    Object__clinit()
+    GDLazyResources__sv_instance = GDLazyResources__new_0()
+    return 0
+    return 0
+end
+def GDLazyResources__initFields(this)
+    GDLazyResources__uset_imageResourceWidthArray(this, jr_newArray(0))
+    if (jexc != 0)
+        return 0
+    end
+    GDLazyResources__uset_imageResourceHeightArray(this, jr_newArray(0))
+    if (jexc != 0)
+        return 0
+    end
+    GDLazyResources__uset_requiredResourcesBeforeLoadingArray(this, jr_newArray(0))
+    if (jexc != 0)
+        return 0
+    end
+    return 0
+    return 0
+end
+def GDLazyResources__init_0(this)
+    Object__init_0(this)
+    if (jexc != 0)
+        return 0
+    end
+    return GDLazyResources__initFields(this)
+    return 0
+end
+def GDLazyResources__new_0()
+    GDLazyResources__clinit()
+    var this = jnew(jcid_GDLazyResources, jsize_GDLazyResources)
+    GDLazyResources__init_0(this)
+    if (jexc != 0)
+        return 0
+    end
+    return this
+    return 0
+end
+def GDLazyResources__s_getInstance_0()
+    GDLazyResources__clinit()
+    return GDLazyResources__sget_instance()
+    return 0
+    return 0
+end
+

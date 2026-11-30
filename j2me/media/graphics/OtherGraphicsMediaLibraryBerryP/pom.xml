@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPBerry</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPBerry</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibraryBerryM</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibraryBerryM</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibraryBerryM</module>
+
+        <module>../../graphics/VectorJavaLibraryBerryM</module>
+
+        <module>../../graphics/BoundsJavaLibraryBerryM</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibraryBerryM</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibraryBerryM</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibraryBerryM</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryBerryM</module>
+
+        <!--
+        ../../
+        <module>../../../../../workberry/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibraryBerryM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../workberry/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibraryBerryM</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibraryBerryM</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibraryBerryM</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibraryBerryM</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibraryBerryM</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibraryBerryM</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../workberry/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryBerryM</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibraryBerryM</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibraryBerryM</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibraryBerryM</module>
+
+    </modules>
+
+</project>
+

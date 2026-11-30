@@ -1,0 +1,73 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.thread
+# jclass BaseImageLoadingProcessor extends Object
+var BaseImageLoadingProcessor__sinit = 0
+var BaseImageLoadingProcessor__sv_instance = 0
+def BaseImageLoadingProcessor__sget_instance()
+    BaseImageLoadingProcessor__clinit()
+    return BaseImageLoadingProcessor__sv_instance
+    return 0
+end
+def BaseImageLoadingProcessor__sset_instance(v)
+    BaseImageLoadingProcessor__clinit()
+    BaseImageLoadingProcessor__sv_instance = v
+    return v
+    return 0
+end
+def BaseImageLoadingProcessor__clinit()
+    if (BaseImageLoadingProcessor__sinit != 0)
+        return 0
+    end
+    BaseImageLoadingProcessor__sinit = 1
+    Object__clinit()
+    BaseImageLoadingProcessor__sv_instance = BaseImageLoadingProcessor__new_0()
+    return 0
+    return 0
+end
+def BaseImageLoadingProcessor__initFields(this)
+    return 0
+    return 0
+end
+def BaseImageLoadingProcessor__init_0(this)
+    Object__init_0(this)
+    if (jexc != 0)
+        return 0
+    end
+    return BaseImageLoadingProcessor__initFields(this)
+    return 0
+end
+def BaseImageLoadingProcessor__new_0()
+    BaseImageLoadingProcessor__clinit()
+    var this = jnew(jcid_BaseImageLoadingProcessor, jsize_BaseImageLoadingProcessor)
+    BaseImageLoadingProcessor__init_0(this)
+    if (jexc != 0)
+        return 0
+    end
+    return this
+    return 0
+end
+def BaseImageLoadingProcessor__s_getInstance_0()
+    BaseImageLoadingProcessor__clinit()
+    return BaseImageLoadingProcessor__sget_instance()
+    return 0
+    return 0
+end
+def BaseImageLoadingProcessor__m_runTask_0(this)
+    return 0
+    return 0
+end
+
