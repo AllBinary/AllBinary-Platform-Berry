@@ -10,7 +10,11 @@
 # method is found by the dispatchers), then berry compiles the program in strict mode (berry -s -c: a syntax error or a
 # name that is no local, parameter or declared global stops it before anything runs; the error line is mapped back to
 # its file) and runs it (berry -s): the runtime setup, the String literals and every static initializer, then "Berry
-# program initialized". A Berry exception (an error message and exit 1) or the time limit fails the module.
+# program initialized". A Java exception a static initializer leaves pending is reported ("Berry static initializer X
+# left exception ...") and reset, not fatal (Tier 3, the Cyber/Gravity/Lobster precedent: microemu Alert, List, DateField,
+# Launcher, ChoiceGroup and PushRegistry throw without a device). A Berry exception (an error message and exit 1), any
+# other nonzero exit, a missing "Berry program initialized" or the time limit fails the module. A later function equal to
+# an earlier one up to its p_/l_ names (overloads with the same Goose kinds) is dropped by the generator with a note.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # compiler: berry.exe (the environment variable BERRY, when set, is used instead, so the executable can move);
