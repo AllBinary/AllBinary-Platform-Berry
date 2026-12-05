@@ -16,7 +16,7 @@
     <properties>
         <cygwin.home>G:/cygwin64</cygwin.home>
         <planned.language>berry</planned.language>
-        <planned.compiler>G:/c/Users/User/AppData/Local/Temp/bry/berry_1.1.0/berry.exe</planned.compiler>
+        <planned.compiler>G:/c/Users/User/AppData/Local/Temp/claude/allbinary_scratch/tools/berry_1.1.0/berry.exe</planned.compiler>
         <planned.compiler.flags>120</planned.compiler.flags>
         <planned.runtime.directory>G:/mnt/bc/mydev/workberry/j2me/J2SEForBerryLibraryBerryM/src/main/java</planned.runtime.directory>
         <planned.fail.on.error>true</planned.fail.on.error>
